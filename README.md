@@ -20,10 +20,15 @@ We were tasked with assisting the Cal Poly Healthy Kids Lab in identifying the p
 2. Is this association moderated by infant temperamental effortful control? (interaction effect)
 
 The memo is organized into 5 sections:
+
 I. Abstract of Key Findings - Overview of the most important discoveries (page 2)
+
 II. Background & Data - Summary of the subject and understanding of data (pages 3-6)
+
 III. Statistical Methods - Our methods of statistical analyses (pages 7-9)
+
 IV. Results and Discussion - Review of results and discussion of implications (page 10-13)
+
 V. Technical Output - Records of data cleaning, models, and visuals with SAS (page 14+)
 
 
